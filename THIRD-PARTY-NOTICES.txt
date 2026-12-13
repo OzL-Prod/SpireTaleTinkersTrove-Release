@@ -1,0 +1,6 @@
+Tinker's Trove - third-party notices
+
+This mod includes no third-party library.
+
+Hytale is a trademark of Hypixel Studios. Tinker's Trove is not made nor endorsed by Hypixel
+Studios. It uses content of the game and includes assets adapted from it.
