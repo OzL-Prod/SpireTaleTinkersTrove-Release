@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 (unreleased)
+## 1.0.0 (2026-12-13)
 
 - **Weapon Stele**: a stone and gold stele that shows any item lying on it, turning and lit. Only its owner takes the item
   back or breaks the stele.
