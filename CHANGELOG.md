@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0 (2026-12-14)
+
+- **Golden Harvest Chest**: a chest of gold and emerald that turns crops to gold by itself. As soon as it holds 1,000 of
+  a crop, they become a golden one, with sparks and a chime. 54 slots, and it holds anything else too. Made at the
+  Farmer's Workbench, Golden tab: a golden carrot, 10 gold bars and an emerald.
+
 ## 1.0.0 (2026-12-13)
 
 - **Weapon Stele**: a stone and gold stele that shows any item lying on it, turning and lit. Only its owner takes the item
