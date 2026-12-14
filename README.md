@@ -22,10 +22,12 @@ Barns full? Turn **1,000 crops into a golden one**, in a new tab of the Farmer's
 
 - **14 crops**: wheat, lettuce, carrot, corn, cauliflower, turnip, aubergine, pumpkin, tomato, chilli, cotton, rice, potato and onion.
 - They glitter, give a soft golden light, and can be put down as decoration.
+- **Greatest Essence of Life**: 1,000 Essences of Life, or 10 Greater ones, make a golden one too.
 
 ### 🥕 Golden Harvest Chest
 
 - Put your crops in it: as soon as it holds **1,000 of one kind**, they turn into a **golden crop** by themselves.
+- **Essences of Life** too: it counts the small and the greater ones together, and makes the greatest one.
 - **54 slots**, and it holds anything else too.
 - Crafted at the Farmer's Workbench, **Golden** tab: 1 golden carrot, 10 gold bars, 1 emerald.
 

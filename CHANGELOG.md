@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.1 (2026-12-14)
+
+- **Greatest Essence of Life**: 1,000 Essences of Life, or 10 Greater ones, make a golden one, at the Farmer's Workbench,
+  Golden tab. It can be put down, like the golden crops.
+- **Golden Harvest Chest**: it turns both essences into the greatest one by itself, and counts them together (9 greater
+  ones and 100 essences make one).
+
 ## 1.1.0 (2026-12-14)
 
 - **Golden Harvest Chest**: a chest of gold and emerald that turns crops to gold by itself. As soon as it holds 1,000 of
